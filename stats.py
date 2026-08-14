@@ -1,7 +1,7 @@
-def get_num_words(book_text):
+def get_num_words(book_text: str) -> int:
     return len(book_text.split())
 
-def get_num_chars(book_text):
+def get_num_chars(book_text: str) -> dict:
     lower_text = book_text.lower()
     unique_chars = set(lower_text)
     output = {}
@@ -9,7 +9,7 @@ def get_num_chars(book_text):
         output[char] = lower_text.count(char)
     return output
 
-def sort_by_char_num(char_counts):
+def sort_by_char_num(char_counts: dict) -> list:
     output = []
     for char, count in char_counts.items():
         output.append({"char": char, "num": count})
