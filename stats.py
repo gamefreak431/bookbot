@@ -9,7 +9,7 @@ def get_num_chars(book_text: str) -> dict:
         output[char] = lower_text.count(char)
     return output
 
-def sort_by_char_num(char_counts: dict) -> list:
+def sort_by_char_num(char_counts: dict[str, int]) -> list:
     output = []
     for char, count in char_counts.items():
         output.append({"char": char, "num": count})
