@@ -39,3 +39,7 @@ python3 main.py books/frankenstein.txt
 ```
 
 The report displays the total word count and the frequency of each alphabetic character, sorted from most to least common.
+
+## Certificate
+
+[![Boot.dev Build a BookBot in Python certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/24cd3deb-ea6e-4df7-8338-06fa21c8c751.jpeg?v=1762670220)](https://www.boot.dev/certificates/24cd3deb-ea6e-4df7-8338-06fa21c8c751)
